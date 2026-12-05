@@ -45,7 +45,7 @@ Library_Management_System/
 ├── db.php
 ├── style.css
 └── library_db.sql
-```text
+```
 
 ⚙️ Setup Instructions
 
