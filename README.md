@@ -27,22 +27,27 @@ This project helps manage books, readers, issuing, and returning books in a digi
 * Backend: PHP
 * Database: MySQL
 * Server: XAMPP (Apache,MySQL)
-
+  
 📂 Project Structure
-
-- home.php
-- login.php
-- addbook.php
-- addreader.php
-- viewbook.php
-- issuebook.php
-- returnbook.php
-- style.css
-- db.php
-- deletebook.php
-- updatebook.php
-- index.php
-- library_db.sql
+│
+├── 📄 index.php
+├── 📄 home.php
+├── 📄 login.php
+│
+├── 📄 addbook.php
+├── 📄 addreader.php
+├── 📄 viewbook.php
+│
+├── 📄 issuebook.php
+├── 📄 returnbook.php
+│
+├── 📄 updatebook.php
+├── 📄 deletebook.php
+│
+├── 📄 db.php
+├── 📄 style.css
+│
+└── 📄 library_db.sql
 
 ⚙️ Setup Instructions
 
