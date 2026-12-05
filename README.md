@@ -68,7 +68,7 @@ Library_Management_System/
 4. Run Project
 
    Open browser:
-  http://localhost/Library/home.php
+  http://localhost/Library/login.php
 
 
 
