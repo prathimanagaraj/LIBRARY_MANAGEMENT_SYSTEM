@@ -29,6 +29,7 @@ This project helps manage books, readers, issuing, and returning books in a digi
 * Server: XAMPP (Apache,MySQL)
   
 📂 Project Structure
+```text
 Library_Management_System/
 │
 ├── index.php
@@ -44,6 +45,7 @@ Library_Management_System/
 ├── db.php
 ├── style.css
 └── library_db.sql
+```text
 
 ⚙️ Setup Instructions
 
